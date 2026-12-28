@@ -1,48 +1,21 @@
-# Jordana de Paula - Branch de Desenvolvimento
+# Workflow do projeto
 
-## Estrutura do Repositório
+## Branches
 
-- **`gh-pages`** - Branch com build produção (dist/) - hospedada em GitHub Pages
-- **`develop`** - Branch de desenvolvimento (source code)
+- `master` guarda o codigo-fonte editavel em React e Vite.
+- `gh-pages` guarda somente a versao compilada publicada pelo GitHub Pages.
 
-## Status Atual
+## Desenvolvimento local
 
-Esta é a branch `develop` onde o código-fonte do projeto React + Vite deve ser mantido.
+```bash
+npm ci
+npm run dev
+```
 
-### Site em Produção
-- 🔗 URL: https://thayllor.github.io/JordanaDePaula/
-- 📦 Branch: `gh-pages`
-- 🚀 Deploy automático via `npm run deploy`
+## Publicacao
 
-## Como Continuar Desenvolvendo
+1. Na `master`, gere a versao de producao com `npm run build`.
+2. Atualize a raiz da branch `gh-pages` com o conteudo da pasta `dist/`.
+3. Envie as duas branches para o GitHub.
 
-1. **Clonar o repositório**
-   ```bash
-   git clone https://github.com/thayllor/JordanaDePaula.git
-   git checkout develop
-   ```
-
-2. **Instalar dependências**
-   ```bash
-   npm install
-   ```
-
-3. **Desenvolver localmente**
-   ```bash
-   npm run dev
-   ```
-
-4. **Deploy para produção**
-   ```bash
-   npm run deploy
-   ```
-
-## Notas
-
-- A branch `gh-pages` contém apenas os arquivos compilados (build output)
-- Todos os commits de desenvolvimento devem ser feitos na branch `develop`
-- O deploy automático via `npm run deploy` constrói e publica para `gh-pages`
-
----
-
-Site desenvolvido com React + TypeScript + Vite
+O Vite ja esta configurado para publicar no caminho `/JordanaDePaula/`.

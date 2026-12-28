@@ -1,0 +1,46 @@
+import { useEffect } from "react";
+import { WHATSAPP_URL } from "../constants/contact";
+
+function TreatmentModal({ treatment, onClose }) {
+  useEffect(() => {
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") onClose();
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [onClose]);
+
+  return (
+    <div className="modal-overlay" onClick={onClose}>
+      <div
+        className="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="treatment-modal-title"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <button className="modal-close" type="button" onClick={onClose} aria-label="Fechar">
+          ×
+        </button>
+
+        <p className="eyebrow"><span />Cuidado personalizado</p>
+        <h2 id="treatment-modal-title">{treatment.title}</h2>
+        <p className="modal-description">{treatment.longDescription}</p>
+
+        <div className="modal-buttons">
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="btn btn-primary"
+          >
+            Conversar sobre este tratamento
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default TreatmentModal;
