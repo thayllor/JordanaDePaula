@@ -36,13 +36,27 @@ function Treatments() {
   useEffect(() => {
     const portal = portalRef.current;
     if (!portal) return undefined;
+    const mobileQuery = window.matchMedia("(max-width: 760px)");
+    if (mobileQuery.matches) {
+      portalStarted.current = true;
+      setPortalPhase("content");
+      return undefined;
+    }
     if (!("IntersectionObserver" in window)) {
       setPortalPhase("content");
       return undefined;
     }
 
     const timers = [];
-    const observer = new IntersectionObserver(([entry]) => {
+    let observer;
+    const showMobileContent = () => {
+      if (!mobileQuery.matches || portalStarted.current) return;
+      portalStarted.current = true;
+      observer?.disconnect();
+      timers.forEach((timer) => window.clearTimeout(timer));
+      setPortalPhase("content");
+    };
+    observer = new IntersectionObserver(([entry]) => {
       if (!entry?.isIntersecting || portalStarted.current) return;
 
       portalStarted.current = true;
@@ -59,7 +73,9 @@ function Treatments() {
     }, { threshold: 0.9 });
 
     observer.observe(portal.querySelector(".treatment-mouth svg") || portal);
+    mobileQuery.addEventListener("change", showMobileContent);
     return () => {
+      mobileQuery.removeEventListener("change", showMobileContent);
       observer.disconnect();
       timers.forEach((timer) => window.clearTimeout(timer));
     };

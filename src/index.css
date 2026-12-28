@@ -705,6 +705,7 @@ a:focus-visible {
 }
 
 @media (max-width: 760px) {
+  .treatment-mouth { display: none; }
   .treatment-mouth svg { width: 88vw; height: 42.95vw; }
   .treatment-content-clip { width: calc(100% - 36px); }
 }
