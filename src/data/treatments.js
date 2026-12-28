@@ -10,49 +10,49 @@ export const treatments = [
     id: "sensibilidade",
     title: "Tratamento para sensibilidade",
     category: "prevention",
-    shortDescription: "Investigação da causa e cuidado para aliviar choques e desconfortos.",
+    shortDescription: "Proteção com minerais e cuidados personalizados para aliviar a sensibilidade.",
     longDescription:
-      "A sensibilidade pode estar relacionada a retrações na gengiva, desgaste do esmalte ou hábitos do dia a dia. Na consulta, investigamos a causa e os teus gatilhos para escolher o cuidado adequado.\n\nQuando indicado, o plano pode incluir produtos dessensibilizantes, orientações para a rotina e pequenas restaurações para proteger áreas expostas. Cada etapa é explicada com calma e pensada para o teu conforto.",
+      "Utilizo produtos ricos em minerais que criam uma camada protetora sobre a região sensível e, quando necessário, faço pequenas restaurações para proteger áreas expostas. Também ajustamos tua rotina de higiene bucal para evitar novos incômodos e, se indicado, podemos associar o uso do laser.",
   },
   {
     id: "aplicacao-de-fluor",
     title: "Aplicação de flúor",
     category: "prevention",
-    shortDescription: "Proteção para fortalecer o esmalte e ajudar a prevenir cáries.",
+    shortDescription: "Prevenção de cáries, apoio em lesões iniciais e, em alguns casos, na sensibilidade.",
     longDescription:
-      "A aplicação de flúor pode ser indicada para fortalecer o esmalte e ajudar a prevenir cáries. Avalio cada caso e explico quando esse cuidado faz sentido para ti.",
+      "Procedimento rápido e indolor que previne cáries, ajuda a frear lesões de cárie em estágio inicial e pode auxiliar, em casos mais leves, na redução da sensibilidade.",
   },
   {
     id: "clareamento",
     title: "Clareamento dental",
     category: "aesthetic",
-    shortDescription: "Um protocolo individual, planejado para respeitar teu sorriso e tua sensibilidade.",
+    shortDescription: "Técnica e protocolo escolhidos para buscar o tom desejado com saúde e o mínimo de sensibilidade.",
     longDescription:
-      "O clareamento começa com uma análise detalhada. A técnica, a concentração do gel e o tempo de uso são definidos para o teu caso, levando em conta teu histórico de sensibilidade e a saúde dos dentes e da gengiva.\n\nO tratamento pode ser feito no consultório, com moldeiras em casa ou combinando as técnicas. Acompanhamos a evolução e conversamos sobre os cuidados para manter o resultado.",
+      "Cada sorriso é único, por isso avalio a condição atual dele considerando, principalmente, teu histórico de sensibilidade, a espessura e a cor atual dos teus dentes, se já fizeste clareamento ou é a primeira vez, a presença de desgastes e a saúde da gengiva. A partir disso, juntos, escolhemos a técnica, a concentração do gel e o tempo de tratamento. Meu objetivo é chegar ao tom máximo de branco para o teu sorriso, sem prejudicar a saúde dental e com o mínimo de sensibilidade possível. Para isso, faço um protocolo com a aplicação de minerais sempre antes de todas as sessões, independentemente do método escolhido. Afinal, aqui no consultório, realizo 3 métodos de clareamento: de consultório, com placa/moldeira ou híbrido (consultório + placa).",
   },
   {
     id: "restauracao-e-tratamento-da-carie",
-    title: "Restauração e tratamento da cárie",
+    title: "Tratamento da cárie e restauração",
     category: "aesthetic",
-    shortDescription: "Remoção da cárie e recuperação da forma e da função do dente.",
+    shortDescription: "O cuidado varia conforme o estágio da cárie e busca preservar ao máximo o dente.",
     longDescription:
-      "O tratamento remove a parte do dente afetada pela cárie e restaura a forma e a função do teu dente. A técnica e o material são escolhidos após uma análise detalhada, considerando a saúde do dente e o encaixe da mordida.",
+      "Nem toda cárie precisa de restauração. Dependendo do estágio em que ela se encontra (inicial, intermediário ou avançado), o tratamento pode envolver apenas ajustes na rotina de higiene bucal, aplicação de flúor, selante ou, quando necessário, a restauração. Faço o diagnóstico com calma e te explico qual é a opção mais adequada para o teu caso, sempre buscando preservar ao máximo o teu dente.",
   },
   {
     id: "restauracao-estetica",
     title: "Restauração estética",
     category: "aesthetic",
-    shortDescription: "Restaurações em resina para harmonizar forma, cor e proporção.",
+    shortDescription: "Facetas e adição de resina para harmonizar o sorriso com o mínimo desgaste possível.",
     longDescription:
-      "A restauração estética pode recuperar pequenos desgastes, fraturas ou diferenças de forma e cor. O trabalho é esculpido em resina, com atenção às formas naturais do dente e ao encaixe da mordida. Conversamos sobre as possibilidades antes de decidir.",
+      "Quando o objetivo é harmonizar teu sorriso, ajustando pequenos detalhes, como tamanho, proporção ou alinhamento, realizo facetas e adição de resina com o mínimo desgaste possível. Aqui eu prezo por preservar ao máximo a estrutura do teu dente e tudo é planejado para deixar teu sorriso mais bonito e natural!",
   },
   {
     id: "placa-de-bruxismo",
     title: "Placa de bruxismo",
     category: "aesthetic",
-    shortDescription: "Placa personalizada para proteger os dentes durante o sono.",
+    shortDescription: "Proteção sob medida para reduzir os impactos de apertar ou ranger os dentes.",
     longDescription:
-      "A placa é confeccionada de forma personalizada para ajudar a proteger os dentes em casos de bruxismo. A indicação, os ajustes e o acompanhamento são definidos após uma análise da tua mordida e dos teus sintomas.",
+      "É uma proteção feita sob medida para os teus dentes, pensada para reduzir o impacto do apertamento ou ranger, especialmente durante o sono. A placa ajuda a proteger o dente de desgastes e fraturas, alivia a sobrecarga da musculatura do rosto e deixa o sono mais tranquilo. Se o teu caso envolver dor na articulação ou sinais mais complexos de disfunção, avalio com calma e, se necessário, indico o acompanhamento com um especialista na área.",
   },
   {
     id: "tratamento-de-canal",
