@@ -708,6 +708,14 @@ a:focus-visible {
   .treatment-mouth { display: none; }
   .treatment-mouth svg { width: 88vw; height: 42.95vw; }
   .treatment-content-clip { width: calc(100% - 36px); }
+  .phase-content.treatment-portal { min-height: 0; }
+  .phase-content .treatment-content-clip { transition: none; }
+  .phase-content .treatment-content-grow {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+  }
 }
 
 .treatment-group-heading {
