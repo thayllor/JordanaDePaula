@@ -71,18 +71,10 @@ export const treatments = [
       "Em uma urgência, avalio o que está causando a dor ou o desconforto e explico as opções de cuidado. O atendimento busca aliviar os sintomas e organizar os próximos passos de tratamento.",
   },
   {
-    id: "extracoes",
-    title: "Extrações dentárias",
+    id: "extracoes-e-sisos",
+    title: "Extração de dentes e remoção de sisos",
     category: "surgery",
-    shortDescription: "Remoções planejadas com atenção ao conforto e à recuperação.",
-    longDescription:
-      "Antes de qualquer extração, analiso o dente (se está inteiro, fraturado, com cárie, doença gengival...) e as estruturas anatômicas importantes ao redor para planejar a remoção com todo o cuidado. Além da análise visual e da realização de alguns testes, fazemos uma radiografia para ter ainda mais detalhes da situação. Todos os riscos e possíveis complicações são explicados com clareza antes de começarmos. Caso seja a tua primeira extração, também te explico cada etapa e as possíveis sensações durante o procedimento para que te sintas tranquilo. Tudo isso para que a remoção do dente seja segura, indolor e não te gere estresse. Depois, passo todas as orientações para as primeiras horas de pós-operatório e acompanho de perto a tua recuperação.",
-  },
-  {
-    id: "sisos",
-    title: "Remoção de sisos",
-    category: "surgery",
-    shortDescription: "Análise dos terceiros molares e remoção quando há indicação.",
+    shortDescription: "Planejamento cuidadoso, explicação de cada etapa e acompanhamento da recuperação.",
     longDescription:
       "Antes de qualquer extração, analiso o dente (se está inteiro, fraturado, com cárie, doença gengival...) e as estruturas anatômicas importantes ao redor para planejar a remoção com todo o cuidado. Além da análise visual e da realização de alguns testes, fazemos uma radiografia para ter ainda mais detalhes da situação. Todos os riscos e possíveis complicações são explicados com clareza antes de começarmos. Caso seja a tua primeira extração, também te explico cada etapa e as possíveis sensações durante o procedimento para que te sintas tranquilo. Tudo isso para que a remoção do dente seja segura, indolor e não te gere estresse. Depois, passo todas as orientações para as primeiras horas de pós-operatório e acompanho de perto a tua recuperação.",
   },
