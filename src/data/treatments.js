@@ -64,11 +64,11 @@ export const treatments = [
   },
   {
     id: "urgencias-e-alivio-da-dor",
-    title: "Urgências e alívio da dor",
+    title: "Atendimento de urgência",
     category: "clinical",
-    shortDescription: "Análise e cuidado para aliviar a dor e orientar os próximos passos.",
+    shortDescription: "Avaliação e alívio de dores, inchaços, dentes quebrados e restaurações que caíram.",
     longDescription:
-      "Em uma urgência, avalio o que está causando a dor ou o desconforto e explico as opções de cuidado. O atendimento busca aliviar os sintomas e organizar os próximos passos de tratamento.",
+      "Dor de dente, inchaço no rosto, inchaço na gengiva, dente quebrado ou restauração que caiu não precisam esperar. Na urgência, meu foco imediato é descobrir a causa do problema, aliviar tua dor e estabilizar a situação com segurança. Te acolho sem julgamentos, explico com clareza o que aconteceu e combinamos juntos os próximos passos no teu ritmo e sem pressa.",
   },
   {
     id: "extracoes-e-sisos",
