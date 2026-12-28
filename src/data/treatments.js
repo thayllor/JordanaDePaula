@@ -58,9 +58,9 @@ export const treatments = [
     id: "tratamento-de-canal",
     title: "Tratamento de canal",
     category: "clinical",
-    shortDescription: "Cuidado da parte interna do dente quando há indicação endodôntica.",
+    shortDescription: "Tratamento feito por etapas, com recursos modernos e atenção ao teu conforto.",
     longDescription:
-      "O tratamento de canal cuida da parte interna do dente quando a polpa está inflamada ou infectada. O objetivo é tratar a causa e preservar o dente sempre que possível. A indicação e as etapas dependem da análise clínica e dos exames necessários.",
+      "Quando a parte interna (nervo) do dente inflama ou infecciona, é preciso realizar uma limpeza minuciosa de todo o dente com o tratamento de canal. Aqui, eu divido esse tratamento em etapas e faço tudo em um ritmo mais tranquilo, respeitando tua sensibilidade e priorizando teu conforto. Por isso, também uso recursos modernos que deixam a consulta mais ágil e segura, e todas as etapas são feitas com anestesia para que tu não sintas nenhum desconforto.",
   },
   {
     id: "urgencias-e-alivio-da-dor",
