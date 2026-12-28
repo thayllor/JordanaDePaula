@@ -5,7 +5,7 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import FirstVisit from "./components/FirstVisit";
 import Treatments from "./components/Treatments";
-import Differentials from "./components/Differentials";
+import OfficeGallery from "./components/OfficeGallery";
 import Reviews from "./components/Reviews";
 import Location from "./components/Location";
 import Contact from "./components/Contact";
@@ -16,7 +16,7 @@ import PrivacyPolicy from "./components/PrivacyPolicy";
 function HomePage() {
   useEffect(() => {
     const targets = document.querySelectorAll(
-      ".hero-content, .hero-media, .about-image, .about-content, .first-visit-heading, .visit-step, .reviews-heading, .review-card, .differentials-grid, .location-heading, .location-media, .contact-container, .footer-container",
+      ".hero-content, .hero-media, .about-image, .about-content, .first-visit-heading, .visit-step, .reviews-heading, .review-card, .office-gallery-grid, .location-heading, .location-media, .contact-container, .footer-container",
     );
     if (!("IntersectionObserver" in window)) return undefined;
 
@@ -30,10 +30,8 @@ function HomePage() {
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -36px 0px" });
     targets.forEach((target, index) => {
-      if (!target.classList.contains("treatment-mouth")) {
-        target.classList.add("reveal-on-scroll");
-        target.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 75}ms`);
-      }
+      target.classList.add("reveal-on-scroll");
+      target.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 75}ms`);
       observer.observe(target);
     });
     return () => {
@@ -50,7 +48,7 @@ function HomePage() {
       <FirstVisit />
       <Treatments />
       <Reviews />
-      <Differentials />
+      <OfficeGallery />
       <Location />
       <Contact />
       <Footer />

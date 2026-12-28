@@ -7,8 +7,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-brand">
-          <img src={logo} alt="Dra. Jordana de Paula, cirurgiã-dentista" />
-          <p>Cuidado próximo, explicado com clareza e pensado para cada sorriso.</p>
+          <img src={logo} alt="Dra. Jordana de Paula, Cirurgiã-Dentista" />
           <p>{siteConfig.cro}</p>
         </div>
 
@@ -19,7 +18,7 @@ function Footer() {
           </a>
           <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>
           <a href={siteConfig.instagramUrl} target="_blank" rel="noreferrer">
-            Instagram
+            Instagram {siteConfig.instagramHandle}
           </a>
           <Link to="/privacidade">Política de privacidade</Link>
         </div>
@@ -27,7 +26,6 @@ function Footer() {
         <div className="footer-location">
           <h2>Onde me encontrar</h2>
           <p>{siteConfig.address}</p>
-          <p>Atendimento particular, com horário agendado.</p>
         </div>
       </div>
 

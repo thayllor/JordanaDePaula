@@ -5,17 +5,17 @@ const steps = [
     number: "01",
     title: "A gente conversa primeiro",
     description:
-      "Antes de qualquer exame, conversamos sobre o que te trouxe até aqui, suas experiências e o que pode deixar esse momento mais confortável.",
+      "Antes de qualquer exame, conversamos sobre o que te trouxe até aqui, tuas experiências e o que pode deixar esse momento mais confortável.",
   },
   {
     number: "02",
-    title: "Uma avaliação com calma",
+    title: "Uma análise detalhada",
     description:
-      "Observo dentes, gengiva e outras estruturas da boca. Com uma câmera, você acompanha as imagens e entende o que estou vendo.",
+      "Observo dentes, gengiva e outras estruturas da boca. Com uma câmera, tu acompanhas as imagens e vês exatamente o que estou vendo em tempo real.",
   },
   {
     number: "03",
-    title: "Exames quando fazem falta",
+    title: "Exames (se preciso)",
     description:
       "Se alguma região precisar de uma análise mais profunda, conversamos sobre exames complementares para apoiar o diagnóstico.",
   },
@@ -23,7 +23,7 @@ const steps = [
     number: "04",
     title: "Um plano feito em conjunto",
     description:
-      "Depois da consulta, organizo as possibilidades e prioridades. Você recebe o plano pelo WhatsApp, com orientações e explicações em áudio.",
+      "Depois da consulta, organizo as possibilidades de tratamento, conforme a prioridade do teu sorriso. Tu recebes o plano pelo WhatsApp, com orientações e explicações em áudio.",
   },
 ];
 
@@ -32,10 +32,10 @@ function FirstVisit() {
     <section className="first-visit" id="primeira-consulta">
       <div className="first-visit-container">
         <div className="first-visit-heading">
-          <p className="eyebrow"><span />Sua primeira consulta</p>
-          <h2>Você vai saber o que está acontecendo em cada etapa.</h2>
+          <p className="eyebrow"><span />Tua primeira consulta</p>
+          <h2>Tu vais saber o que está acontecendo em cada etapa.</h2>
           <p>
-            O atendimento começa na conversa. A ideia é que você tenha tempo
+            O atendimento começa na conversa. A ideia é que tu tenhas tempo
             para perguntar, entender e decidir com segurança.
           </p>
         </div>

@@ -10,8 +10,8 @@ function Location() {
       <div className="location-container">
         <div className="location-heading">
           <p className="eyebrow"><span />Como chegar</p>
-          <h2>Consultório em Rio Grande</h2>
-          <p>Rua Zalony, 160 · Edifício Le Grand · sala 607</p>
+          <h2>Consultório no Centro de Rio Grande</h2>
+          <p>Rua Zalony, 160 · Edifício Le Grand · Sala 607</p>
           <a className="location-directions" href={mapLink} target="_blank" rel="noreferrer">
             Abrir rota no Google Maps <span aria-hidden="true">↗</span>
           </a>
@@ -25,7 +25,7 @@ function Location() {
           <div className="location-map">
             <iframe
               src={mapEmbedUrl}
-              title="Mapa do consultório da Dra. Jordana em Rio Grande"
+              title="Mapa do consultório da Dra. Jordana no Centro de Rio Grande"
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen

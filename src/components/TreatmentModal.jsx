@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { WHATSAPP_URL } from "../constants/contact";
+import { cleaningFlow } from "../data/cleaningFlow";
 
 function TreatmentModal({ treatment, onClose }) {
   useEffect(() => {
@@ -26,7 +27,23 @@ function TreatmentModal({ treatment, onClose }) {
 
         <p className="eyebrow"><span />Cuidado personalizado</p>
         <h2 id="treatment-modal-title">{treatment.title}</h2>
-        <p className="modal-description">{treatment.longDescription}</p>
+        {treatment.id === "limpeza" ? (
+          <ol className="cleaning-flow" aria-label="Etapas da limpeza dental">
+            {cleaningFlow.map((step, index) => (
+              <li className="cleaning-flow-step" key={step.title}>
+                <span className="cleaning-flow-number" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div>
+                  <h3>{step.title}</h3>
+                  <p>{step.description}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <p className="modal-description">{treatment.longDescription}</p>
+        )}
 
         <div className="modal-buttons">
           <a

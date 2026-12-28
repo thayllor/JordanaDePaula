@@ -3,9 +3,9 @@ import logo from "../assets/brand-logo-dark.png";
 import { scrollToSection } from "../utils/scrollToSection";
 
 const navItems = [
+  { label: "Sobre", sectionId: "#sobre" },
   { label: "Primeira consulta", sectionId: "#primeira-consulta" },
   { label: "Tratamentos", sectionId: "#tratamentos" },
-  { label: "Sobre", sectionId: "#sobre" },
   { label: "Localização", sectionId: "#localizacao" },
 ];
 
