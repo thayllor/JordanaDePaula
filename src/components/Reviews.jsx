@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { reviews } from "../data/reviews";
 
-const googleReviewsUrl = "https://share.google/QYgBfxNG5U9XflqL3";
+const googleReviewsUrl =
+  "https://www.google.com/search?q=avalia%C3%A7%C3%B5es+sobre+dra.+jordana+de+paula+%E2%80%A2+dentista+rio+grande";
 
 function Reviews() {
   const [current, setCurrent] = useState(0);
