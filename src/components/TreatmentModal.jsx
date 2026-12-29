@@ -42,7 +42,11 @@ function TreatmentModal({ treatment, onClose }) {
             ))}
           </ol>
         ) : (
-          <p className="modal-description">{treatment.longDescription}</p>
+          <div className="modal-description">
+            {treatment.longDescription.split(/\n\s*\n/).map((paragraph, index) => (
+              <p key={`${treatment.id}-${index}`}>{paragraph}</p>
+            ))}
+          </div>
         )}
 
         <div className="modal-buttons">

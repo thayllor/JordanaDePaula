@@ -1206,9 +1206,14 @@ a:focus-visible {
 }
 
 .modal-description {
+  display: grid;
+  gap: 0.9rem;
   color: #657166;
   font-size: 0.89rem;
-  white-space: pre-line;
+}
+
+.modal-description p {
+  margin: 0;
 }
 
 .cleaning-flow {
