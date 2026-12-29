@@ -12,7 +12,7 @@ export const treatments = [
     category: "prevention",
     shortDescription: "Proteção com minerais e cuidados personalizados para aliviar a sensibilidade.",
     longDescription:
-      "Utilizo produtos ricos em minerais que criam uma camada protetora sobre a região sensível e, quando necessário, faço pequenas restaurações para proteger áreas expostas. Também ajustamos tua rotina de higiene bucal para evitar novos incômodos e, se indicado, podemos associar o uso do laser.",
+      "Utilizo produtos ricos em minerais que criam uma camada protetora sobre a região sensível e, quando necessário, faço pequenas restaurações para proteger áreas expostas.\n\nTambém ajustamos tua rotina de higiene bucal para evitar novos incômodos e, se indicado, podemos associar o uso do laser.",
   },
   {
     id: "aplicacao-de-fluor",
