@@ -8,7 +8,7 @@ export const profile = {
   tagline:
     "Uma consulta sem pressa, livre de julgamentos e com cada etapa explicada com calma.",
   biography:
-    "Acredito que um bom tratamento começa com escuta. Quero que cada diva ou divo entenda as possibilidades, participe das escolhas e se sinta respeitada no próprio ritmo. Aqui, a conversa e o conforto fazem parte do cuidado.",
+    "Acredito que um bom tratamento começa com escuta. Quero que cada diva ou divo entenda as possibilidades, participe das escolhas e se sinta respeitado no próprio ritmo. Aqui, a conversa e o conforto fazem parte do cuidado.",
   photo,
   aboutPhoto,
   symbol,
