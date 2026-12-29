@@ -19,5 +19,7 @@ export const profile = {
     "Escuta sem pressa",
     "Explicações em linguagem simples",
     "Plano pensado e personalizado pra ti",
+    "Atendimento para adultos e crianças",
+    "Experiência no atendimento de pessoas com deficiência e neurodivergentes",
   ],
 };
